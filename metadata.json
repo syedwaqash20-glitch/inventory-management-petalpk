@@ -1,0 +1,5 @@
+{
+  "name": "Petal.pk Business Dashboard",
+  "description": "A comprehensive business management dashboard for Petal.pk to handle Shopify order imports, detailed cost calculations (Pots, Plants, Logistics), profit/loss visualization, and intelligent inventory bundling logic for self-watering pots.",
+  "requestFramePermissions": []
+}
